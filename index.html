@@ -3,19 +3,136 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CI/CD Static Website</title>
+  <title>Aura Beauty & Hair Salon</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <h1>Welcome to My CI/CD Static Site</h1>
-    <p>Deployed automatically via GitHub Actions.</p>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">AURA SALON</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#booking" class="btn-small">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <button id="actionBtn">Click Me</button>
-    <p id="message"></p>
-  </main>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Elevate Your Natural Beauty</h1>
+      <p>Precision haircuts, luxury color treatments, and rejuvenating spa care tailored just for you.</p>
+      <a href="#booking" class="btn-primary">Schedule an Appointment</a>
+    </div>
+  </section>
+
+  <!-- Services & Pricing -->
+  <section id="services" class="services section">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-subtitle">Transparent pricing with expert stylists and premium products.</p>
+
+      <div class="service-grid">
+        <div class="service-card">
+          <h3>Haircut & Blowout</h3>
+          <p>Includes consultation, relaxing scalp wash, precision cut, and signature styling.</p>
+          <span class="price">$45</span>
+        </div>
+
+        <div class="service-card">
+          <h3>Balayage & Gloss</h3>
+          <p>Hand-painted dimensional highlights paired with a shine-enhancing toner treatment.</p>
+          <span class="price">$140</span>
+        </div>
+
+        <div class="service-card">
+          <h3>Hydrating Facial</h3>
+          <p>Deep cleansing, gentle exfoliation, and nourishing mask for glowing skin.</p>
+          <span class="price">$75</span>
+        </div>
+
+        <div class="service-card">
+          <h3>Signature Manicure & Pedicure</h3>
+          <p>Nail shaping, cuticle care, exfoliating scrub, massage, and gel or classic polish.</p>
+          <span class="price">$65</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Hours -->
+  <section id="about" class="about section">
+    <div class="container about-grid">
+      <div>
+        <h2>Why Choose Aura Salon?</h2>
+        <p>Founded with a passion for modern styling and holistic self-care, Aura Salon provides a calm, welcoming retreat where you leave feeling refreshed and confident.</p>
+        <ul class="highlights">
+          <li>✓ Cruelty-free, salon-grade botanical products</li>
+          <li>✓ Certified master colorists and estheticians</li>
+          <li>✓ Complimentary herbal tea & espresso bar</li>
+        </ul>
+      </div>
+      <div class="hours-box">
+        <h3>Opening Hours</h3>
+        <ul>
+          <li><span>Tuesday – Friday:</span> <span>10:00 AM – 8:00 PM</span></li>
+          <li><span>Saturday:</span> <span>9:00 AM – 6:00 PM</span></li>
+          <li><span>Sunday – Monday:</span> <span>Closed</span></li>
+        </ul>
+        <p class="address">123 Blossom Avenue, Suite 200</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment Booking Form -->
+  <section id="booking" class="booking section">
+    <div class="container">
+      <h2 class="section-title">Book Your Visit</h2>
+      <p class="section-subtitle">Select your preferred service and date, and we will confirm your slot.</p>
+
+      <form id="bookingForm" class="booking-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" required placeholder="Jane Doe" />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" required placeholder="(555) 123-4567" />
+        </div>
+
+        <div class="form-group">
+          <label for="service">Select Service</label>
+          <select id="service" required>
+            <option value="">-- Choose a Service --</option>
+            <option value="Haircut & Blowout">Haircut & Blowout ($45)</option>
+            <option value="Balayage & Gloss">Balayage & Gloss ($140)</option>
+            <option value="Hydrating Facial">Hydrating Facial ($75)</option>
+            <option value="Signature Mani-Pedi">Signature Mani-Pedi ($65)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" required />
+        </div>
+
+        <button type="submit" class="btn-primary full-width">Request Appointment</button>
+        <p id="formMessage" class="form-message"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Aura Beauty & Hair Salon. All rights reserved.</p>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>
